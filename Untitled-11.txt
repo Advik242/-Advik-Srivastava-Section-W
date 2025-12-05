@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gun Water Snake Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: greenyellow;
+      margin: 0;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #333;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+    .navbar a:hover {
+      background-color: #575757;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+    .scoreboard, .result, .buttons {
+      margin: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .gun {
+      background-color: black;
+      color: white;
+    }
+    .water {
+      background-color: blue;
+      color: white;
+    }
+    .snake {
+      background-color: green;
+      color: white;
+    }
+    .winner {
+      font-size: 20px;
+      font-weight: bold;
+      color: darkgreen;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Rules</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <h1>Gun Water Snake Game</h1>
+  
+  <div class="buttons">
+    <button class="gun" onclick="playRound('Gun')">Gun</button>
+    <button class="water" onclick="playRound('Water')">Water</button>
+    <button class="snake" onclick="playRound('Snake')">Snake</button>
+  </div>
+  
+  <div class="scoreboard">
+    <p>Round: <span id="round">1</span> / 10</p>
+    <p>Player Score: <span id="playerScore">0</span></p>
+    <p>Computer Score: <span id="computerScore">0</span></p>
+  </div>
+  
+  <div class="result" id="result"></div>
+  <div class="winner" id="winner"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
